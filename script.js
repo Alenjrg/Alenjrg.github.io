@@ -1,17 +1,17 @@
 // Mobile navigation toggle
 const navToggle = document.querySelector(".nav-toggle");
-const primaryNav = document.querySelector(".primary-nav");
-const navLinks = document.querySelectorAll(".nav-link");
+const mobileNav = document.querySelector(".mobile-nav");
+const allNavLinks = document.querySelectorAll(".sidebar-nav-link, .nav-link");
 
-if (navToggle && primaryNav) {
+if (navToggle && mobileNav) {
   navToggle.addEventListener("click", () => {
-    const isOpen = primaryNav.classList.toggle("is-open");
+    const isOpen = mobileNav.classList.toggle("is-open");
     navToggle.setAttribute("aria-expanded", String(isOpen));
   });
 
-  navLinks.forEach((link) => {
+  mobileNav.querySelectorAll(".nav-link").forEach((link) => {
     link.addEventListener("click", () => {
-      primaryNav.classList.remove("is-open");
+      mobileNav.classList.remove("is-open");
       navToggle.setAttribute("aria-expanded", "false");
     });
   });
@@ -25,16 +25,26 @@ if ("IntersectionObserver" in window && sections.length > 0) {
       entries.forEach((entry) => {
         if (!entry.isIntersecting) return;
         const id = entry.target.getAttribute("id");
-        navLinks.forEach((link) => {
+        allNavLinks.forEach((link) => {
           link.classList.toggle("is-active", link.getAttribute("href") === `#${id}`);
         });
       });
     },
-    { rootMargin: "-35% 0px -55% 0px" }
+    { rootMargin: "-30% 0px -60% 0px" }
   );
 
   sections.forEach((section) => observer.observe(section));
 }
+
+// Subtle cursor spotlight on cards
+const spotlightCards = document.querySelectorAll(".spotlight-card");
+spotlightCards.forEach((card) => {
+  card.addEventListener("pointermove", (event) => {
+    const rect = card.getBoundingClientRect();
+    card.style.setProperty("--mouse-x", `${event.clientX - rect.left}px`);
+    card.style.setProperty("--mouse-y", `${event.clientY - rect.top}px`);
+  });
+});
 
 // Copy email button
 const copyBtn = document.getElementById("copy-email-btn");

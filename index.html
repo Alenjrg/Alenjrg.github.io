@@ -13,163 +13,249 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <header class="site-header" id="top">
-    <div class="container header-inner">
+  <!-- Mobile Top Bar (hidden on desktop split-screen) -->
+  <header class="mobile-header">
+    <div class="mobile-header-inner">
       <a href="#top" class="brand" aria-label="Home">
         <span class="brand-prompt" aria-hidden="true">&gt;_</span>
         <span class="brand-name">steven.gonzalez</span>
       </a>
-
       <button
         class="nav-toggle"
         type="button"
         aria-expanded="false"
-        aria-controls="primary-nav"
+        aria-controls="mobile-nav"
         aria-label="Toggle navigation menu"
       >
         <span class="nav-toggle-bar"></span>
         <span class="nav-toggle-bar"></span>
       </button>
-
-      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
-        <ul class="nav-list">
-          <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="#projects" class="nav-link">Projects</a></li>
-          <li><a href="#experience" class="nav-link">Experience</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
-      </nav>
     </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+      <ul class="mobile-nav-list">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main id="main-content">
-    <!-- Hero Section -->
-    <section class="hero section" aria-labelledby="hero-title">
-      <div class="container hero-inner">
+  <div class="layout-shell" id="top">
+    <!-- Fixed Left Sidebar on Desktop -->
+    <aside class="sidebar" aria-label="Profile and navigation">
+      <div class="sidebar-top">
         <p class="eyebrow">
           <span class="status-dot" aria-hidden="true"></span>
-          Computer Engineering &amp; Mathematics @ Mizzou
+          Mizzou '30 · CompE &amp; Math
         </p>
-        <h1 class="hero-title" id="hero-title">
-          Engineering autonomous systems &amp; embedded software.
-        </h1>
-        <p class="hero-subtitle">
-          I'm <strong>Steven Gonzalez-Alfonso</strong>, a dual-degree Computer Engineering
-          and Mathematics student at the University of Missouri - Columbia working on
-          robotics, sensor integration, and real-time control systems.
+        <h1 class="sidebar-name">Steven Gonzalez-Alfonso</h1>
+        <p class="sidebar-role">
+          Autonomous Systems &amp; Embedded Software
         </p>
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">View Projects</a>
-          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
-        </div>
-      </div>
-    </section>
+        <p class="sidebar-tagline">
+          Building reliable robotics, sensor integration, and real-time control systems.
+        </p>
 
-    <!-- About & Education Section -->
-    <section class="section" id="about" aria-labelledby="about-heading">
-      <div class="container">
+        <nav class="sidebar-nav" aria-label="Section navigation">
+          <ul class="sidebar-nav-list">
+            <li>
+              <a href="#about" class="sidebar-nav-link is-active">
+                <span class="nav-indicator" aria-hidden="true"></span>
+                <span class="nav-num">01</span>
+                <span>About</span>
+              </a>
+            </li>
+            <li>
+              <a href="#experience" class="sidebar-nav-link">
+                <span class="nav-indicator" aria-hidden="true"></span>
+                <span class="nav-num">02</span>
+                <span>Experience</span>
+              </a>
+            </li>
+            <li>
+              <a href="#projects" class="sidebar-nav-link">
+                <span class="nav-indicator" aria-hidden="true"></span>
+                <span class="nav-num">03</span>
+                <span>Projects</span>
+              </a>
+            </li>
+            <li>
+              <a href="#contact" class="sidebar-nav-link">
+                <span class="nav-indicator" aria-hidden="true"></span>
+                <span class="nav-num">04</span>
+                <span>Contact</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="sidebar-bottom">
+        <ul class="sidebar-socials" aria-label="Social links">
+          <li>
+            <a href="https://github.com/Alenjrg" target="_blank" rel="noopener noreferrer" class="social-pill">
+              GitHub ↗
+            </a>
+          </li>
+          <li>
+            <a href="https://linkedin.com/in/stevengonzalez" target="_blank" rel="noopener noreferrer" class="social-pill">
+              LinkedIn ↗
+            </a>
+          </li>
+          <li>
+            <a href="mailto:alenjrg25@gmail.com" class="social-pill">
+              Email
+            </a>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Right Scrolling Content Column -->
+    <main class="content-col" id="main-content">
+      <!-- 01 / About & Education -->
+      <section class="section" id="about" aria-labelledby="about-heading">
         <div class="section-header">
           <span class="section-index" aria-hidden="true">01</span>
           <h2 class="section-title" id="about-heading">About &amp; Education</h2>
         </div>
 
-        <div class="about-grid">
-          <div class="about-copy">
-            <div class="card edu-card">
-              <div class="edu-top">
-                <h3 class="edu-school">University of Missouri - Columbia</h3>
-                <span class="edu-period">Aug 2026 – May 2030</span>
-              </div>
-              <p class="edu-degree">
-                B.S. in Computer Engineering &amp; B.S. in Mathematics
-                <span class="edu-gpa">GPA: 4.0/4.0</span>
-              </p>
-              <p class="edu-coursework">
-                <strong>Relevant Coursework:</strong> Calculus III, University Physics I,
-                Statics and Elementary Strength of Materials, Foundations of Engineering
-              </p>
-            </div>
+        <p class="lead-copy">
+          I'm a dual-degree <strong>Computer Engineering</strong> and <strong>Mathematics</strong> student
+          at the University of Missouri - Columbia focused on bridging hardware and software—from
+          microcontroller sensor integration to closed-loop Python control systems.
+        </p>
 
-            <p class="interests-line">
-              <strong>Interests:</strong> Quantitative Finance, Tennis, Star Wars
-            </p>
-            <p class="languages-line">
-              <strong>Spoken Languages:</strong> English, Spanish (Bilingual)
-            </p>
+        <div class="card spotlight-card edu-card">
+          <div class="edu-top">
+            <h3 class="edu-school">University of Missouri - Columbia</h3>
+            <span class="edu-period">Aug 2026 – May 2030</span>
           </div>
-
-          <aside class="skills-card" aria-label="Technical skills">
-            <h3 class="skills-heading">Technical Skills</h3>
-
-            <p class="skill-group-label">Languages</p>
-            <ul class="tag-list">
-              <li class="tag">Python</li>
-              <li class="tag">C++ (Foundational)</li>
-            </ul>
-
-            <p class="skill-group-label">Hardware &amp; Embedded</p>
-            <ul class="tag-list">
-              <li class="tag">Raspberry Pi</li>
-              <li class="tag">IMU / ToF / RGB Sensors</li>
-              <li class="tag">VEX V5</li>
-            </ul>
-
-            <p class="skill-group-label">Tools &amp; Platforms</p>
-            <ul class="tag-list">
-              <li class="tag">Linux</li>
-              <li class="tag">Git</li>
-            </ul>
-          </aside>
+          <p class="edu-degree">
+            B.S. in Computer Engineering &amp; B.S. in Mathematics
+            <span class="edu-gpa">GPA: 4.0/4.0</span>
+          </p>
+          <p class="edu-coursework">
+            <strong>Relevant Coursework:</strong> Calculus III, University Physics I,
+            Statics and Elementary Strength of Materials, Foundations of Engineering
+          </p>
         </div>
-      </div>
-    </section>
 
-    <!-- Projects Section -->
-    <section class="section" id="projects" aria-labelledby="projects-heading">
-      <div class="container">
+        <div class="card spotlight-card skills-card">
+          <h3 class="card-kicker">Technical Skills</h3>
+          <div class="skills-groups">
+            <div class="skill-group">
+              <span class="skill-group-label">Languages</span>
+              <ul class="tag-list">
+                <li class="tag">Python</li>
+                <li class="tag">C++ (Foundational)</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <span class="skill-group-label">Hardware &amp; Embedded</span>
+              <ul class="tag-list">
+                <li class="tag">Raspberry Pi</li>
+                <li class="tag">IMU / ToF / RGB Sensors</li>
+                <li class="tag">VEX V5</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <span class="skill-group-label">Tools &amp; Spoken</span>
+              <ul class="tag-list">
+                <li class="tag">Linux</li>
+                <li class="tag">Git</li>
+                <li class="tag">English &amp; Spanish (Bilingual)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <p class="interests-line">
+          <strong>Interests:</strong> Quantitative Finance, Tennis, Star Wars
+        </p>
+      </section>
+
+      <!-- 02 / Experience -->
+      <section class="section" id="experience" aria-labelledby="experience-heading">
         <div class="section-header">
           <span class="section-index" aria-hidden="true">02</span>
+          <h2 class="section-title" id="experience-heading">Experience</h2>
+        </div>
+
+        <article class="card spotlight-card exp-card">
+          <div class="exp-meta">
+            <span class="exp-period">Aug 2026 – Present</span>
+            <span class="exp-badge">4-Person Team · 20+ Wheel Iterations</span>
+          </div>
+          <h3 class="exp-role">Subsystems &amp; Prototyping Team Member</h3>
+          <p class="exp-org">Mars Rover Team</p>
+          <ul class="detail-bullets">
+            <li>
+              Collaborated with a 4-person team to iterate and validate 20+ rover wheel
+              geometries and structural tolerances for simulated Martian terrain.
+            </li>
+            <li>
+              Coordinated subsystem integration requirements between mechanical assemblies,
+              onboard electronics, and control hardware.
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- 03 / Projects -->
+      <section class="section" id="projects" aria-labelledby="projects-heading">
+        <div class="section-header">
+          <span class="section-index" aria-hidden="true">03</span>
           <h2 class="section-title" id="projects-heading">Projects</h2>
         </div>
 
-        <div class="projects-grid">
-          <article class="card project-card">
+        <div class="projects-stack">
+          <article class="card spotlight-card project-card">
             <div class="project-top">
-              <span class="project-type">2026 – Present</span>
+              <span class="project-period">2026 – Present</span>
               <div class="project-links">
-                <a href="https://alenjrg.github.io/twinkle-toes-robot/" target="_blank" rel="noopener noreferrer" aria-label="Autonomous Indoor Smoke Detection Robot live site">Live Site ↗</a>
-                <a href="https://github.com/Alenjrg" target="_blank" rel="noopener noreferrer" aria-label="Steven Gonzalez-Alfonso on GitHub">GitHub ↗</a>
+                <a href="https://alenjrg.github.io/twinkle-toes-robot/" target="_blank" rel="noopener noreferrer">Live Site ↗</a>
+                <a href="https://github.com/Alenjrg" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
               </div>
             </div>
             <h3 class="project-title">Autonomous Indoor Smoke Detection Robot</h3>
             <p class="project-desc">
-              Architected an autonomous patrol and hazard-detection system on a Raspberry Pi
-              integrating a 9-axis IMU, Time-of-Flight (ToF) VCSEL distance sensors, surface
-              RGB sensors, and an OLED status display. Implemented real-time sensor polling
-              and state-machine navigation logic in Python with addressable RGB LED alerts.
+              Autonomous patrol and hazard-detection platform on a Raspberry Pi integrating
+              a 9-axis IMU, Time-of-Flight (ToF) VCSEL distance sensors, surface RGB sensors,
+              and an OLED status display with real-time Python state-machine navigation and
+              addressable RGB LED alerts.
             </p>
+            <div class="metrics-row">
+              <span class="metric-chip">9-Axis IMU + ToF VCSEL</span>
+              <span class="metric-chip">Real-Time State Machine</span>
+              <span class="metric-chip">OLED + RGB Alerts</span>
+            </div>
             <ul class="tag-list tag-list-sm">
               <li class="tag">Python</li>
               <li class="tag">Raspberry Pi</li>
-              <li class="tag">IMU / ToF / RGB</li>
-              <li class="tag">State Machine</li>
+              <li class="tag">Sensor Fusion</li>
             </ul>
           </article>
 
-          <article class="card project-card">
+          <article class="card spotlight-card project-card">
             <div class="project-top">
-              <span class="project-type">Mar 2025 – May 2025</span>
+              <span class="project-period">Mar 2025 – May 2025</span>
               <div class="project-links">
-                <a href="https://github.com/Alenjrg" target="_blank" rel="noopener noreferrer" aria-label="Steven Gonzalez-Alfonso on GitHub">GitHub ↗</a>
+                <a href="https://github.com/Alenjrg" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
               </div>
             </div>
             <h3 class="project-title">VEX V5 Autonomous Vehicle</h3>
             <p class="project-desc">
-              Developed Python control software for VEX V5 robotics hardware, optimizing
-              communication loops and timing logic to reduce system latency by 20%
-              (80ms response times). Implemented closed-loop sensory feedback algorithms for
-              automated obstacle navigation and chassis stability across 20 test runs.
+              Python control software for VEX V5 robotics hardware with optimized
+              communication loops and closed-loop sensory feedback algorithms for automated
+              obstacle navigation and chassis stability.
             </p>
+            <div class="metrics-row">
+              <span class="metric-chip">−20% Latency</span>
+              <span class="metric-chip">80ms Response Time</span>
+              <span class="metric-chip">20 Validated Test Runs</span>
+            </div>
             <ul class="tag-list tag-list-sm">
               <li class="tag">Python</li>
               <li class="tag">VEX V5</li>
@@ -177,45 +263,11 @@
             </ul>
           </article>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Experience Section -->
-    <section class="section" id="experience" aria-labelledby="experience-heading">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-index" aria-hidden="true">03</span>
-          <h2 class="section-title" id="experience-heading">Experience</h2>
-        </div>
-
-        <ol class="timeline">
-          <li class="timeline-item">
-            <div class="timeline-meta">
-              <span class="timeline-period">Aug 2026 – Present</span>
-              <span class="timeline-company">Mars Rover Team</span>
-            </div>
-            <div class="timeline-body">
-              <h3 class="timeline-role">Subsystems &amp; Prototyping Team Member</h3>
-              <ul class="timeline-bullets">
-                <li>
-                  Collaborated with a 4-person team to iterate and validate 20+ rover wheel
-                  geometries and structural tolerances for simulated Martian terrain.
-                </li>
-                <li>
-                  Coordinated subsystem integration requirements between mechanical assemblies,
-                  onboard electronics, and control hardware.
-                </li>
-              </ul>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="section" id="contact" aria-labelledby="contact-heading">
-      <div class="container">
-        <div class="card contact-card">
+      <!-- 04 / Contact -->
+      <section class="section" id="contact" aria-labelledby="contact-heading">
+        <div class="card spotlight-card contact-card">
           <div class="section-header">
             <span class="section-index" aria-hidden="true">04</span>
             <h2 class="section-title" id="contact-heading">Contact</h2>
@@ -237,22 +289,15 @@
             </button>
           </div>
           <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
-
-          <ul class="social-links" aria-label="Social links">
-            <li><a href="https://github.com/Alenjrg" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-            <li><a href="https://linkedin.com/in/stevengonzalez" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-          </ul>
         </div>
-      </div>
-    </section>
-  </main>
+      </section>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>&copy; <span id="year">2026</span> Steven Gonzalez-Alfonso. Hosted on GitHub Pages.</p>
-      <a href="#top" class="back-to-top">Back to top ↑</a>
-    </div>
-  </footer>
+      <footer class="site-footer">
+        <p>&copy; <span id="year">2026</span> Steven Gonzalez-Alfonso · Built with HTML, CSS &amp; JS</p>
+        <a href="#top" class="back-to-top">Back to top ↑</a>
+      </footer>
+    </main>
+  </div>
 
   <script src="script.js"></script>
 </body>
