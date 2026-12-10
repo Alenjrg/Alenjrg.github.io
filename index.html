@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal website of Steven Gonzalez-Alfonso — Computer Engineering & Mathematics student at the University of Missouri - Columbia building robotics and embedded systems." />
+  <title>Steven Gonzalez-Alfonso — Computer Engineering &amp; Mathematics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-prompt" aria-hidden="true">&gt;_</span>
+        <span class="brand-name">steven.gonzalez</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <p class="eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          Computer Engineering &amp; Mathematics @ Mizzou
+        </p>
+        <h1 class="hero-title" id="hero-title">
+          Engineering autonomous systems &amp; embedded software.
+        </h1>
+        <p class="hero-subtitle">
+          I'm <strong>Steven Gonzalez-Alfonso</strong>, a dual-degree Computer Engineering
+          and Mathematics student at the University of Missouri - Columbia working on
+          robotics, sensor integration, and real-time control systems.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Education Section -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index" aria-hidden="true">01</span>
+          <h2 class="section-title" id="about-heading">About &amp; Education</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <div class="card edu-card">
+              <div class="edu-top">
+                <h3 class="edu-school">University of Missouri - Columbia</h3>
+                <span class="edu-period">Aug 2026 – May 2030</span>
+              </div>
+              <p class="edu-degree">
+                B.S. in Computer Engineering &amp; B.S. in Mathematics
+                <span class="edu-gpa">GPA: 4.0/4.0</span>
+              </p>
+              <p class="edu-coursework">
+                <strong>Relevant Coursework:</strong> Calculus III, University Physics I,
+                Statics and Elementary Strength of Materials, Foundations of Engineering
+              </p>
+            </div>
+
+            <p class="interests-line">
+              <strong>Interests:</strong> Quantitative Finance, Tennis, Star Wars
+            </p>
+            <p class="languages-line">
+              <strong>Spoken Languages:</strong> English, Spanish (Bilingual)
+            </p>
+          </div>
+
+          <aside class="skills-card" aria-label="Technical skills">
+            <h3 class="skills-heading">Technical Skills</h3>
+
+            <p class="skill-group-label">Languages</p>
+            <ul class="tag-list">
+              <li class="tag">Python</li>
+              <li class="tag">C++ (Foundational)</li>
+            </ul>
+
+            <p class="skill-group-label">Hardware &amp; Embedded</p>
+            <ul class="tag-list">
+              <li class="tag">Raspberry Pi</li>
+              <li class="tag">IMU / ToF / RGB Sensors</li>
+              <li class="tag">VEX V5</li>
+            </ul>
+
+            <p class="skill-group-label">Tools &amp; Platforms</p>
+            <ul class="tag-list">
+              <li class="tag">Linux</li>
+              <li class="tag">Git</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index" aria-hidden="true">02</span>
+          <h2 class="section-title" id="projects-heading">Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-type">2026 – Present</span>
+              <div class="project-links">
+                <a href="https://alenjrg.github.io/twinkle-toes-robot/" target="_blank" rel="noopener noreferrer" aria-label="Autonomous Indoor Smoke Detection Robot live site">Live Site ↗</a>
+                <a href="https://github.com/Alenjrg" target="_blank" rel="noopener noreferrer" aria-label="Steven Gonzalez-Alfonso on GitHub">GitHub ↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">Autonomous Indoor Smoke Detection Robot</h3>
+            <p class="project-desc">
+              Architected an autonomous patrol and hazard-detection system on a Raspberry Pi
+              integrating a 9-axis IMU, Time-of-Flight (ToF) VCSEL distance sensors, surface
+              RGB sensors, and an OLED status display. Implemented real-time sensor polling
+              and state-machine navigation logic in Python with addressable RGB LED alerts.
+            </p>
+            <ul class="tag-list tag-list-sm">
+              <li class="tag">Python</li>
+              <li class="tag">Raspberry Pi</li>
+              <li class="tag">IMU / ToF / RGB</li>
+              <li class="tag">State Machine</li>
+            </ul>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-type">Mar 2025 – May 2025</span>
+              <div class="project-links">
+                <a href="https://github.com/Alenjrg" target="_blank" rel="noopener noreferrer" aria-label="Steven Gonzalez-Alfonso on GitHub">GitHub ↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">VEX V5 Autonomous Vehicle</h3>
+            <p class="project-desc">
+              Developed Python control software for VEX V5 robotics hardware, optimizing
+              communication loops and timing logic to reduce system latency by 20%
+              (80ms response times). Implemented closed-loop sensory feedback algorithms for
+              automated obstacle navigation and chassis stability across 20 test runs.
+            </p>
+            <ul class="tag-list tag-list-sm">
+              <li class="tag">Python</li>
+              <li class="tag">VEX V5</li>
+              <li class="tag">Closed-Loop Control</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index" aria-hidden="true">03</span>
+          <h2 class="section-title" id="experience-heading">Experience</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-period">Aug 2026 – Present</span>
+              <span class="timeline-company">Mars Rover Team</span>
+            </div>
+            <div class="timeline-body">
+              <h3 class="timeline-role">Subsystems &amp; Prototyping Team Member</h3>
+              <ul class="timeline-bullets">
+                <li>
+                  Collaborated with a 4-person team to iterate and validate 20+ rover wheel
+                  geometries and structural tolerances for simulated Martian terrain.
+                </li>
+                <li>
+                  Coordinated subsystem integration requirements between mechanical assemblies,
+                  onboard electronics, and control hardware.
+                </li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="card contact-card">
+          <div class="section-header">
+            <span class="section-index" aria-hidden="true">04</span>
+            <h2 class="section-title" id="contact-heading">Contact</h2>
+          </div>
+          <p class="contact-copy">
+            Interested in robotics, embedded systems, or quantitative finance?
+            Feel free to reach out or connect with me online.
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:alenjrg25@gmail.com" class="btn btn-primary">Send an Email</a>
+            <button
+              type="button"
+              class="btn btn-secondary"
+              id="copy-email-btn"
+              data-email="alenjrg25@gmail.com"
+            >
+              Copy Email
+            </button>
+          </div>
+          <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+
+          <ul class="social-links" aria-label="Social links">
+            <li><a href="https://github.com/Alenjrg" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://linkedin.com/in/stevengonzalez" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Steven Gonzalez-Alfonso. Hosted on GitHub Pages.</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
