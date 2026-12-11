@@ -36,6 +36,21 @@ if ("IntersectionObserver" in window && sections.length > 0) {
   sections.forEach((section) => observer.observe(section));
 }
 
+// Expandable engineering notes on project cards
+document.querySelectorAll(".notes-toggle").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    const notes = btn.nextElementSibling;
+    if (!notes) return;
+    const isExpanded = btn.getAttribute("aria-expanded") === "true";
+    btn.setAttribute("aria-expanded", String(!isExpanded));
+    notes.hidden = isExpanded;
+    const label = btn.querySelector("span:first-child");
+    if (label) {
+      label.textContent = isExpanded ? "Read engineering notes" : "Hide engineering notes";
+    }
+  });
+});
+
 // Subtle cursor spotlight on cards
 const spotlightCards = document.querySelectorAll(".spotlight-card");
 spotlightCards.forEach((card) => {

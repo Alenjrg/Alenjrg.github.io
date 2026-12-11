@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Personal website of Steven Gonzalez-Alfonso — Computer Engineering & Mathematics student at the University of Missouri - Columbia building robotics and embedded systems." />
-  <title>Steven Gonzalez-Alfonso — Computer Engineering &amp; Mathematics</title>
+  <meta name="description" content="Personal website of Steven Gonzalez-Alfonso — Computer Engineering & Mathematics student at Mizzou exploring robotics, embedded systems, and quantitative modeling." />
+  <title>Steven Gonzalez-Alfonso</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -33,10 +33,10 @@
     </div>
     <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
       <ul class="mobile-nav-list">
-        <li><a href="#about" class="nav-link">About</a></li>
-        <li><a href="#experience" class="nav-link">Experience</a></li>
-        <li><a href="#projects" class="nav-link">Projects</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#story" class="nav-link">Story</a></li>
+        <li><a href="#projects" class="nav-link">Builds</a></li>
+        <li><a href="#lab" class="nav-link">Lab</a></li>
+        <li><a href="#contact" class="nav-link">Connect</a></li>
       </ul>
     </nav>
   </header>
@@ -47,44 +47,44 @@
       <div class="sidebar-top">
         <p class="eyebrow">
           <span class="status-dot" aria-hidden="true"></span>
-          Mizzou '30 · CompE &amp; Math
+          Columbia, MO · Mizzou '30
         </p>
         <h1 class="sidebar-name">Steven Gonzalez-Alfonso</h1>
         <p class="sidebar-role">
-          Autonomous Systems &amp; Embedded Software
+          CompE &amp; Math · Builder of Physical &amp; Mathematical Systems
         </p>
         <p class="sidebar-tagline">
-          Building reliable robotics, sensor integration, and real-time control systems.
+          Curious about how hardware, control loops, and mathematical models behave when they meet the real world.
         </p>
 
         <nav class="sidebar-nav" aria-label="Section navigation">
           <ul class="sidebar-nav-list">
             <li>
-              <a href="#about" class="sidebar-nav-link is-active">
+              <a href="#story" class="sidebar-nav-link is-active">
                 <span class="nav-indicator" aria-hidden="true"></span>
                 <span class="nav-num">01</span>
-                <span>About</span>
-              </a>
-            </li>
-            <li>
-              <a href="#experience" class="sidebar-nav-link">
-                <span class="nav-indicator" aria-hidden="true"></span>
-                <span class="nav-num">02</span>
-                <span>Experience</span>
+                <span>Story &amp; Now</span>
               </a>
             </li>
             <li>
               <a href="#projects" class="sidebar-nav-link">
                 <span class="nav-indicator" aria-hidden="true"></span>
+                <span class="nav-num">02</span>
+                <span>Deep Dives</span>
+              </a>
+            </li>
+            <li>
+              <a href="#lab" class="sidebar-nav-link">
+                <span class="nav-indicator" aria-hidden="true"></span>
                 <span class="nav-num">03</span>
-                <span>Projects</span>
+                <span>Quant &amp; Off-Clock</span>
               </a>
             </li>
             <li>
               <a href="#contact" class="sidebar-nav-link">
                 <span class="nav-indicator" aria-hidden="true"></span>
                 <span class="nav-num">04</span>
-                <span>Contact</span>
+                <span>Connect</span>
               </a>
             </li>
           </ul>
@@ -124,72 +124,167 @@
 
     <!-- Right Scrolling Content Column -->
     <main class="content-col" id="main-content">
-      <!-- 01 / About & Education -->
-      <section class="section" id="about" aria-labelledby="about-heading">
+      <!-- 01 / Story & Now -->
+      <section class="section" id="story" aria-labelledby="story-heading">
         <div class="section-header">
           <span class="section-index" aria-hidden="true">01</span>
-          <h2 class="section-title" id="about-heading">About &amp; Education</h2>
+          <h2 class="section-title" id="story-heading">Story &amp; What I'm Exploring</h2>
         </div>
 
-        <p class="lead-copy">
-          I'm a dual-degree <strong>Computer Engineering</strong> and <strong>Mathematics</strong> student
-          at the University of Missouri - Columbia focused on bridging hardware and software—from
-          microcontroller sensor integration to closed-loop Python control systems.
-        </p>
-
-        <div class="card spotlight-card edu-card">
-          <div class="edu-top">
-            <h3 class="edu-school">University of Missouri - Columbia</h3>
-            <span class="edu-period">Aug 2026 – May 2030</span>
-          </div>
-          <p class="edu-degree">
-            B.S. in Computer Engineering &amp; B.S. in Mathematics
-            <span class="edu-gpa">GPA: 4.0/4.0</span>
+        <div class="prose-block">
+          <p>
+            Most of my favorite problems live right where messy physical reality meets clean math.
+            That's why I'm pursuing a dual degree in <strong>Computer Engineering</strong> and
+            <strong>Mathematics</strong> at the University of Missouri - Columbia—I like understanding
+            the whole stack, from the physics of a wheel gripping simulated regolith to the
+            control loops and probability models running in code.
           </p>
-          <p class="edu-coursework">
-            <strong>Relevant Coursework:</strong> Calculus III, University Physics I,
-            Statics and Elementary Strength of Materials, Foundations of Engineering
+          <p>
+            Outside the lab, I'm bilingual in English and Spanish, spend way too much time
+            analyzing tennis match dynamics, and will happily debate Star Wars lore.
           </p>
         </div>
 
-        <div class="card spotlight-card skills-card">
-          <h3 class="card-kicker">Technical Skills</h3>
-          <div class="skills-groups">
-            <div class="skill-group">
-              <span class="skill-group-label">Languages</span>
-              <ul class="tag-list">
-                <li class="tag">Python</li>
-                <li class="tag">C++ (Foundational)</li>
-              </ul>
-            </div>
-            <div class="skill-group">
-              <span class="skill-group-label">Hardware &amp; Embedded</span>
-              <ul class="tag-list">
-                <li class="tag">Raspberry Pi</li>
-                <li class="tag">IMU / ToF / RGB Sensors</li>
-                <li class="tag">VEX V5</li>
-              </ul>
-            </div>
-            <div class="skill-group">
-              <span class="skill-group-label">Tools &amp; Spoken</span>
-              <ul class="tag-list">
-                <li class="tag">Linux</li>
-                <li class="tag">Git</li>
-                <li class="tag">English &amp; Spanish (Bilingual)</li>
-              </ul>
-            </div>
-          </div>
+        <div class="card spotlight-card now-card">
+          <h3 class="card-kicker">What I'm Working On Now</h3>
+          <ul class="now-list">
+            <li>
+              <span class="now-tag">Rover</span>
+              <span>
+                Iterating with a 4-person subteam on the <strong>Mizzou Mars Rover Team</strong>—testing
+                20+ wheel geometries and making sure mechanical assemblies actually line up with
+                onboard electronics and control hardware.
+              </span>
+            </li>
+            <li>
+              <span class="now-tag">Study</span>
+              <span>
+                Diving into multivariable calculus (Calc III), mechanics/statics, and foundational
+                C++ alongside Python embedded workflows.
+              </span>
+            </li>
+            <li>
+              <span class="now-tag">Curiosity</span>
+              <span>
+                Exploring quantitative finance—specifically how stochastic calculus and Monte Carlo
+                methods model uncertainty (try the interactive sandbox below).
+              </span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 02 / Engineering Deep Dives -->
+      <section class="section" id="projects" aria-labelledby="projects-heading">
+        <div class="section-header">
+          <span class="section-index" aria-hidden="true">02</span>
+          <h2 class="section-title" id="projects-heading">Engineering Deep Dives</h2>
         </div>
 
-        <p class="interests-line">
-          <strong>Interests:</strong> Quantitative Finance, Tennis, Star Wars
-        </p>
+        <div class="projects-stack">
+          <article class="card spotlight-card project-card">
+            <div class="project-top">
+              <span class="project-period">2026 – Present · Raspberry Pi &amp; Python</span>
+              <div class="project-links">
+                <a href="https://alenjrg.github.io/twinkle-toes-robot/" target="_blank" rel="noopener noreferrer">Project Site ↗</a>
+                <a href="https://github.com/Alenjrg" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">Autonomous Indoor Smoke Detection Robot</h3>
+            <p class="project-desc">
+              Instead of relying on stationary ceiling detectors, I wanted to see what it takes to
+              put hazard detection on wheels—an autonomous patrol platform that navigates indoor
+              spaces, reads its environment in real time, and signals anomalies visually.
+            </p>
+            <div class="metrics-row">
+              <span class="metric-chip">9-Axis IMU + ToF VCSEL</span>
+              <span class="metric-chip">Surface RGB + OLED</span>
+              <span class="metric-chip">Addressable RGB Alerts</span>
+            </div>
+
+            <button type="button" class="notes-toggle" aria-expanded="false">
+              <span>Read engineering notes</span>
+              <span class="notes-arrow" aria-hidden="true">↓</span>
+            </button>
+
+            <div class="engineering-notes" hidden>
+              <div class="note-item">
+                <h4>Architecture</h4>
+                <p>
+                  Built around a deterministic Python state machine on a Raspberry Pi that polls
+                  Time-of-Flight VCSEL distance sensors for obstacle avoidance, a 9-axis IMU for
+                  orientation, and surface RGB sensors while updating an onboard OLED status display.
+                </p>
+              </div>
+              <div class="note-item">
+                <h4>What I Learned</h4>
+                <p>
+                  Sensor fusion and timing discipline matter just as much as raw hardware—noisy
+                  polling loops quickly degrade navigation if state transitions aren't cleanly decoupled.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="card spotlight-card project-card">
+            <div class="project-top">
+              <span class="project-period">Mar 2025 – May 2025 · VEX V5 &amp; Python</span>
+              <div class="project-links">
+                <a href="https://github.com/Alenjrg" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">VEX V5 Autonomous Vehicle</h3>
+            <p class="project-desc">
+              My deep dive into closed-loop control under tight timing constraints: getting a
+              physical chassis to navigate obstacles reliably without human intervention.
+            </p>
+            <div class="metrics-row">
+              <span class="metric-chip">−20% System Latency</span>
+              <span class="metric-chip">80ms Response Time</span>
+              <span class="metric-chip">20 Validated Runs</span>
+            </div>
+
+            <button type="button" class="notes-toggle" aria-expanded="false">
+              <span>Read engineering notes</span>
+              <span class="notes-arrow" aria-hidden="true">↓</span>
+            </button>
+
+            <div class="engineering-notes" hidden>
+              <div class="note-item">
+                <h4>The Bottleneck</h4>
+                <p>
+                  Early test runs suffered from sluggish reaction times during obstacle turns.
+                  By streamlining the Python communication loops and tightening timing logic, I cut
+                  response latency by 20% down to 80ms.
+                </p>
+              </div>
+              <div class="note-item">
+                <h4>Validation</h4>
+                <p>
+                  Paired closed-loop sensory feedback with structural chassis checks across 20
+                  consecutive test runs to ensure repeatability, not just a lucky one-off demo.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 03 / Quant & Off-Clock -->
+      <section class="section" id="lab" aria-labelledby="lab-heading">
+        <div class="section-header">
+          <span class="section-index" aria-hidden="true">03</span>
+          <h2 class="section-title" id="lab-heading">Quant Sandbox &amp; Off the Clock</h2>
+        </div>
 
         <div class="card spotlight-card quant-card" aria-labelledby="quant-heading">
           <div class="quant-header">
             <div>
-              <h3 class="card-kicker" id="quant-heading">Quant Sandbox · Monte Carlo (GBM)</h3>
-              <p class="quant-sub">30 simulated geometric Brownian motion paths over 1Y</p>
+              <h3 class="card-kicker" id="quant-heading">Interactive · Monte Carlo (GBM)</h3>
+              <p class="quant-sub">
+                A tiny playground for one of my favorite math ideas: modeling asset paths with
+                Geometric Brownian Motion. Tweak drift and volatility to see how uncertainty fans out.
+              </p>
             </div>
             <button type="button" class="btn-mini" id="quant-rerun">Re-simulate</button>
           </div>
@@ -213,107 +308,35 @@
             </div>
           </div>
         </div>
-      </section>
 
-      <!-- 02 / Experience -->
-      <section class="section" id="experience" aria-labelledby="experience-heading">
-        <div class="section-header">
-          <span class="section-index" aria-hidden="true">02</span>
-          <h2 class="section-title" id="experience-heading">Experience</h2>
-        </div>
-
-        <article class="card spotlight-card exp-card">
-          <div class="exp-meta">
-            <span class="exp-period">Aug 2026 – Present</span>
-            <span class="exp-badge">4-Person Team · 20+ Wheel Iterations</span>
+        <div class="offclock-grid">
+          <div class="card spotlight-card mini-card">
+            <h3 class="mini-card-title">Tennis</h3>
+            <p>
+              Nothing clears my head like an hour on the court—fast geometry, momentum shifts,
+              and split-second adjustments.
+            </p>
           </div>
-          <h3 class="exp-role">Subsystems &amp; Prototyping Team Member</h3>
-          <p class="exp-org">Mars Rover Team</p>
-          <ul class="detail-bullets">
-            <li>
-              Collaborated with a 4-person team to iterate and validate 20+ rover wheel
-              geometries and structural tolerances for simulated Martian terrain.
-            </li>
-            <li>
-              Coordinated subsystem integration requirements between mechanical assemblies,
-              onboard electronics, and control hardware.
-            </li>
-          </ul>
-        </article>
-      </section>
-
-      <!-- 03 / Projects -->
-      <section class="section" id="projects" aria-labelledby="projects-heading">
-        <div class="section-header">
-          <span class="section-index" aria-hidden="true">03</span>
-          <h2 class="section-title" id="projects-heading">Projects</h2>
-        </div>
-
-        <div class="projects-stack">
-          <article class="card spotlight-card project-card">
-            <div class="project-top">
-              <span class="project-period">2026 – Present</span>
-              <div class="project-links">
-                <a href="https://alenjrg.github.io/twinkle-toes-robot/" target="_blank" rel="noopener noreferrer">Live Site ↗</a>
-                <a href="https://github.com/Alenjrg" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-              </div>
-            </div>
-            <h3 class="project-title">Autonomous Indoor Smoke Detection Robot</h3>
-            <p class="project-desc">
-              Autonomous patrol and hazard-detection platform on a Raspberry Pi integrating
-              a 9-axis IMU, Time-of-Flight (ToF) VCSEL distance sensors, surface RGB sensors,
-              and an OLED status display with real-time Python state-machine navigation and
-              addressable RGB LED alerts.
+          <div class="card spotlight-card mini-card">
+            <h3 class="mini-card-title">Star Wars</h3>
+            <p>
+              Long-time fan of the universe and lore—which is why the sidebar lets you swap the
+              site's <strong>Kyber crystal</strong> color anytime.
             </p>
-            <div class="metrics-row">
-              <span class="metric-chip">9-Axis IMU + ToF VCSEL</span>
-              <span class="metric-chip">Real-Time State Machine</span>
-              <span class="metric-chip">OLED + RGB Alerts</span>
-            </div>
-            <ul class="tag-list tag-list-sm">
-              <li class="tag">Python</li>
-              <li class="tag">Raspberry Pi</li>
-              <li class="tag">Sensor Fusion</li>
-            </ul>
-          </article>
-
-          <article class="card spotlight-card project-card">
-            <div class="project-top">
-              <span class="project-period">Mar 2025 – May 2025</span>
-              <div class="project-links">
-                <a href="https://github.com/Alenjrg" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-              </div>
-            </div>
-            <h3 class="project-title">VEX V5 Autonomous Vehicle</h3>
-            <p class="project-desc">
-              Python control software for VEX V5 robotics hardware with optimized
-              communication loops and closed-loop sensory feedback algorithms for automated
-              obstacle navigation and chassis stability.
-            </p>
-            <div class="metrics-row">
-              <span class="metric-chip">−20% Latency</span>
-              <span class="metric-chip">80ms Response Time</span>
-              <span class="metric-chip">20 Validated Test Runs</span>
-            </div>
-            <ul class="tag-list tag-list-sm">
-              <li class="tag">Python</li>
-              <li class="tag">VEX V5</li>
-              <li class="tag">Closed-Loop Control</li>
-            </ul>
-          </article>
+          </div>
         </div>
       </section>
 
-      <!-- 04 / Contact -->
+      <!-- 04 / Connect -->
       <section class="section" id="contact" aria-labelledby="contact-heading">
         <div class="card spotlight-card contact-card">
           <div class="section-header">
             <span class="section-index" aria-hidden="true">04</span>
-            <h2 class="section-title" id="contact-heading">Contact</h2>
+            <h2 class="section-title" id="contact-heading">Let's Connect</h2>
           </div>
           <p class="contact-copy">
-            Interested in robotics, embedded systems, or quantitative finance?
-            Feel free to reach out or connect with me online.
+            Always happy to chat about robotics, embedded systems, quantitative finance, or
+            interesting engineering problems.
           </p>
 
           <div class="contact-actions">
@@ -337,6 +360,6 @@
     </main>
   </div>
 
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>
