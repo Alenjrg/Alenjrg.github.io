@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -92,6 +92,16 @@
       </div>
 
       <div class="sidebar-bottom">
+        <div class="kyber-switcher" role="group" aria-label="Kyber crystal accent theme">
+          <span class="kyber-label">Kyber</span>
+          <div class="kyber-dots">
+            <button type="button" class="kyber-dot is-active" data-theme="cyan" title="Guardian Cyan" aria-label="Guardian Cyan theme"></button>
+            <button type="button" class="kyber-dot" data-theme="emerald" title="Consular Emerald" aria-label="Consular Emerald theme"></button>
+            <button type="button" class="kyber-dot" data-theme="crimson" title="Sith Crimson" aria-label="Sith Crimson theme"></button>
+            <button type="button" class="kyber-dot" data-theme="violet" title="Amethyst Violet" aria-label="Amethyst Violet theme"></button>
+          </div>
+        </div>
+
         <ul class="sidebar-socials" aria-label="Social links">
           <li>
             <a href="https://github.com/Alenjrg" target="_blank" rel="noopener noreferrer" class="social-pill">
@@ -174,6 +184,35 @@
         <p class="interests-line">
           <strong>Interests:</strong> Quantitative Finance, Tennis, Star Wars
         </p>
+
+        <div class="card spotlight-card quant-card" aria-labelledby="quant-heading">
+          <div class="quant-header">
+            <div>
+              <h3 class="card-kicker" id="quant-heading">Quant Sandbox · Monte Carlo (GBM)</h3>
+              <p class="quant-sub">30 simulated geometric Brownian motion paths over 1Y</p>
+            </div>
+            <button type="button" class="btn-mini" id="quant-rerun">Re-simulate</button>
+          </div>
+
+          <div class="quant-canvas-wrap">
+            <canvas id="quant-canvas" aria-label="Monte Carlo stock price simulation chart"></canvas>
+          </div>
+
+          <div class="quant-controls">
+            <label class="quant-slider">
+              <span>Drift (μ): <strong id="drift-val">+8%</strong></span>
+              <input type="range" id="drift-input" min="-10" max="25" step="1" value="8" />
+            </label>
+            <label class="quant-slider">
+              <span>Volatility (σ): <strong id="vol-val">20%</strong></span>
+              <input type="range" id="vol-input" min="5" max="50" step="1" value="20" />
+            </label>
+            <div class="quant-stat">
+              <span class="quant-stat-label">Mean Terminal</span>
+              <strong class="quant-stat-val" id="quant-mean">$108.30</strong>
+            </div>
+          </div>
+        </div>
       </section>
 
       <!-- 02 / Experience -->
@@ -298,6 +337,6 @@
     </main>
   </div>
 
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>

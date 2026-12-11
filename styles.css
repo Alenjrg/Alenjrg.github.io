@@ -8,10 +8,32 @@
   --text-muted: #94a3b8;
   --accent: #38bdf8;
   --accent-soft: rgba(56, 189, 248, 0.12);
+  --accent-rgb: 56, 189, 248;
   --green: #34d399;
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   --radius: 12px;
+}
+
+html[data-kyber="emerald"] {
+  --accent: #34d399;
+  --accent-soft: rgba(52, 211, 153, 0.12);
+  --accent-rgb: 52, 211, 153;
+  --border-hover: rgba(52, 211, 153, 0.45);
+}
+
+html[data-kyber="crimson"] {
+  --accent: #f43f5e;
+  --accent-soft: rgba(244, 63, 94, 0.14);
+  --accent-rgb: 244, 63, 94;
+  --border-hover: rgba(244, 63, 94, 0.45);
+}
+
+html[data-kyber="violet"] {
+  --accent: #a855f7;
+  --accent-soft: rgba(168, 85, 247, 0.14);
+  --accent-rgb: 168, 85, 247;
+  --border-hover: rgba(168, 85, 247, 0.45);
 }
 
 *,
@@ -197,7 +219,68 @@ button:focus-visible {
   color: var(--accent);
 }
 
-/* Sidebar Socials */
+/* Sidebar Socials & Kyber Switcher */
+.sidebar-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.kyber-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.kyber-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.kyber-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.kyber-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.kyber-dot[data-theme="cyan"] {
+  background: #38bdf8;
+}
+
+.kyber-dot[data-theme="emerald"] {
+  background: #34d399;
+}
+
+.kyber-dot[data-theme="crimson"] {
+  background: #f43f5e;
+}
+
+.kyber-dot[data-theme="violet"] {
+  background: #a855f7;
+}
+
+.kyber-dot:hover {
+  transform: scale(1.18);
+}
+
+.kyber-dot.is-active {
+  border-color: var(--text);
+  box-shadow: 0 0 10px var(--accent);
+}
+
 .sidebar-socials {
   display: flex;
   flex-wrap: wrap;
@@ -287,7 +370,7 @@ button:focus-visible {
   transition: opacity 0.25s ease;
   background: radial-gradient(
     420px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
-    rgba(56, 189, 248, 0.1),
+    rgba(var(--accent-rgb), 0.11),
     transparent 65%
   );
 }
@@ -354,6 +437,127 @@ button:focus-visible {
   margin: 0;
   font-size: 0.92rem;
   color: var(--text-muted);
+}
+
+.interests-line {
+  margin-bottom: 1.25rem;
+}
+
+/* Quant Monte Carlo Sandbox */
+.quant-card {
+  padding: 1.4rem;
+}
+
+.quant-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.quant-header .card-kicker {
+  margin-bottom: 0.25rem;
+}
+
+.quant-sub {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.btn-mini {
+  padding: 0.35rem 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid rgba(var(--accent-rgb), 0.3);
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.18s ease, transform 0.15s ease;
+}
+
+.btn-mini:hover {
+  background: rgba(var(--accent-rgb), 0.2);
+  transform: translateY(-1px);
+}
+
+.quant-canvas-wrap {
+  width: 100%;
+  height: 170px;
+  margin-bottom: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: rgba(8, 12, 20, 0.7);
+  overflow: hidden;
+}
+
+#quant-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.quant-controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 1rem;
+  align-items: center;
+}
+
+.quant-slider {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.quant-slider strong {
+  font-family: var(--font-mono);
+  color: var(--text);
+}
+
+.quant-slider input[type="range"] {
+  width: 100%;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.quant-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding: 0.45rem 0.75rem;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.quant-stat-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.quant-stat-val {
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  color: var(--accent);
+}
+
+@media (max-width: 640px) {
+  .quant-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .quant-stat {
+    align-items: flex-start;
+  }
 }
 
 .edu-coursework strong,
